@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sudoku", "Sudoku\Sudoku.csproj", "{8775A917-4365-4841-9149-75C622C76127}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Solver", "Solver\Solver.csproj", "{4D17BE7F-A3DB-206C-9EBA-B0689281B6D3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8775A917-4365-4841-9149-75C622C76127}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8775A917-4365-4841-9149-75C622C76127}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8775A917-4365-4841-9149-75C622C76127}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8775A917-4365-4841-9149-75C622C76127}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4D17BE7F-A3DB-206C-9EBA-B0689281B6D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D17BE7F-A3DB-206C-9EBA-B0689281B6D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D17BE7F-A3DB-206C-9EBA-B0689281B6D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D17BE7F-A3DB-206C-9EBA-B0689281B6D3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D2B40E34-46B4-4B6B-9849-D63ABD898C36}
+	EndGlobalSection
+EndGlobal

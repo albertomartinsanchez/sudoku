@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(dir:*)",
+      "Bash(dotnet build:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
