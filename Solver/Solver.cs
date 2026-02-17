@@ -2,11 +2,12 @@ using System.Diagnostics;
 
 public static class Solver
 {
+    private static int? _printOrigin;
+
     public static bool TrySolve(Sudoku sudoku)
     {
         if (sudoku.IsSolved)
         {
-            Debug.WriteLine("Already solved.");
             return true;
         }
 
@@ -23,9 +24,8 @@ public static class Solver
                 || !sudoku.GetSection(emptyCell).IsValid())
             {
 
-                Console.WriteLine("Failed!:");
-                sudoku.Print();
-                Console.WriteLine();
+                Debug.WriteLine($"Invalid value {i} at cell ({emptyCell.Row}, {emptyCell.Column}). Backtracking...");
+                PrintOnTop(sudoku);
 
                 continue;
             }
@@ -36,5 +36,14 @@ public static class Solver
 
         emptyCell.Value = null; // backtrack reset
         return false;
+    }
+
+
+    public static void PrintOnTop(Sudoku sudoku)
+    {
+        _printOrigin ??= Console.CursorTop;
+        Console.SetCursorPosition(0, _printOrigin.Value);
+        sudoku.Print();
+        Console.WriteLine();
     }
 }

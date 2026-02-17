@@ -8,6 +8,9 @@ obj/
 *.userosscache
 *.sln.docstates
 
+## Claude Code
+.claude/
+
 ## VS Code
 .vscode/
 

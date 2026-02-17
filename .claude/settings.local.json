@@ -4,7 +4,10 @@
       "Bash(git init:*)",
       "Bash(dir:*)",
       "Bash(dotnet build:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nInitial commit: Sudoku solver with backtracking\n\n- Sudoku class library with Cell, CellGroup, and Sudoku types\n- Solver console app with backtracking algorithm\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(gh repo create:*)",
+      "Bash(git rm:*)"
     ]
   }
 }
